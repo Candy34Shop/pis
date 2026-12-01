@@ -221,8 +221,6 @@ Yönetici Paneli sekmeleri:
 
 ### 🤝 Katkıda Bulunma
 
-Bu proje dahili bir AWS Quick uygulamasıdır. Katkıda bulunmak için:
-
 #### Kod Standartları
 - **TypeScript strict mode** — `any` tipinden kaçının
 - **Bileşen boyutu:** Tek dosya bileşenler için ~300 satır sınırı; aşarsa `views/` altında yeni dosyaya taşıyın
@@ -233,7 +231,7 @@ Bu proje dahili bir AWS Quick uygulamasıdır. Katkıda bulunmak için:
 #### Geliştirme Ortamı Kurulumu
 ```bash
 # Repoyu klonlayın
-git clone https://github.com/kullanici/personel-izin-sistemi.git
+git clone https://github.com/Candy34Shop/pis.git
 cd personel-izin-sistemi
 
 # Bağımlılıkları yükleyin
@@ -277,20 +275,14 @@ npm run dev
 
 | Versiyon | Tarih | Özet |
 |---|---|---|
-| 1.0 | 2026-11 | İlk yayın: Temel izin sistemi, onay akışı |
+| 1.1 | 2026-11 | İlk yayın: Temel izin sistemi, onay akışı |
 | 1.1 | 2026-11 | Yönetici paneli, kıdem/ekstra/ödül kuralları |
-| 1.2 | 2026-11 | Bildirimler, Dashboard modernizasyonu |
-| 1.3 | 2026-11 | 6 yeni ekran (evrak, değişiklik, geçmiş, grafik) |
-| 1.4 | 2026-11 | Modal talep, özel onaylayıcı, izin dönemleri, login |
-| 1.5 | 2026-11 | Tam TR/EN çeviri desteği |
-| 1.6 | 2026-11 | Güvenlik iyileştirmeleri (hash, kilit, kimlik değiştirme kaldırıldı) |
-| 1.7 | 2026-11 | Kod modülerleştirme (13 kaynak dosya, 300 satır sınırı) |
-
----
-
-### 📜 Lisans
-
-Bu proje dahili kullanım için geliştirilmiştir. Ticari lisanslama için lütfen iletişime geçin.
+| 1.1 | 2026-11 | Bildirimler, Dashboard modernizasyonu |
+| 1.1 | 2026-11 | 6 yeni ekran (evrak, değişiklik, geçmiş, grafik) |
+| 1.1 | 2026-11 | Modal talep, özel onaylayıcı, izin dönemleri, login |
+| 1.1 | 2026-11 | Tam TR/EN çeviri desteği |
+| 1.1 | 2026-11 | Güvenlik iyileştirmeleri (hash, kilit, kimlik değiştirme kaldırıldı) |
+| 1.2 | 2026-11 | Kod modülerleştirme (13 kaynak dosya, 300 satır sınırı) |
 
 ---
 ---
@@ -523,7 +515,7 @@ This is an internal AWS Quick application. To contribute:
 #### Local Development Setup
 ```bash
 # Clone the repository
-git clone https://github.com/user/employee-leave-system.git
+git clone https://github.com/Candy34Shop/pis.git
 cd employee-leave-system
 
 # Install dependencies
@@ -567,21 +559,13 @@ npm run dev
 
 | Version | Date | Summary |
 |---|---|---|
-| 1.0 | 2026-11 | Initial release: Core leave system, approval workflow |
+| 1.1 | 2026-11 | Initial release: Core leave system, approval workflow |
 | 1.1 | 2026-11 | Admin panel, seniority/extra/bonus rules |
-| 1.2 | 2026-11 | Notifications, Dashboard modernisation |
-| 1.3 | 2026-11 | 6 new screens (docs, changes, history, chart) |
-| 1.4 | 2026-11 | Modal requests, custom approver, seasons, login |
-| 1.5 | 2026-11 | Full TR/EN bilingual support |
-| 1.6 | 2026-11 | Security hardening (hashing, lock, identity-switch removed) |
-| 1.7 | 2026-11 | Code modularisation (13 source files, 300-line limit) |
+| 1.1 | 2026-11 | Notifications, Dashboard modernisation |
+| 1.1 | 2026-11 | 6 new screens (docs, changes, history, chart) |
+| 1.1 | 2026-11 | Modal requests, custom approver, seasons, login |
+| 1.1 | 2026-11 | Full TR/EN bilingual support |
+| 1.1 | 2026-11 | Security hardening (hashing, lock, identity-switch removed) |
+| 1.2 | 2026-11 | Code modularisation (13 source files, 300-line limit) |
 
 ---
-
-### 📜 License
-
-This project was developed for internal use. For commercial licensing, please get in touch.
-
----
-
-*Built with ❤️ on [AWS Quick](https://aws.amazon.com/quicksight/)*
