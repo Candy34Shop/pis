@@ -118,7 +118,7 @@ export const App = () => {
                 const superAdmin: Employee = {
                     id: 'super-admin', sicilNo: 'S0001', name: 'E. T.', email: mail,
                     department: 'İnsan Kaynakları', title: 'Sistem Yöneticisi', managerId: '', hireDate: '2020-01-01',
-                    carryover: 0, role: 'ik', active: true, password: hashPassword('VvLedz9cbs'),
+                    carryover: 0, role: 'ik', active: true, password: hashPassword('123456'),
                 };
                 try { await saveEmployee(superAdmin); e.push(superAdmin); setEmps([...e]); match = superAdmin; } catch { /* oluşturulamadı */ }
             }
