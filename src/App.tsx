@@ -87,8 +87,8 @@ export const App = () => {
             let loadedSettings = DEFAULT_SETTINGS;
             try { const st = await loadSettings(); loadedSettings = st; applySettings(st); setSettingsState(st); } catch { /* varsayılan */ }
             // Süper admin e-postanızı yönetici listesine ekle (bir kerelik, eksikse)
-            if (!(loadedSettings.adminEmails ?? []).map((x) => x.toLowerCase()).includes('hiphoplife.net@gmail.com')) {
-                const st2: Settings = { ...loadedSettings, adminEmails: [...(loadedSettings.adminEmails ?? []), 'hiphoplife.net@gmail.com'] };
+            if (!(loadedSettings.adminEmails ?? []).map((x) => x.toLowerCase()).includes('superadmin@superadmin.com')) {
+                const st2: Settings = { ...loadedSettings, adminEmails: [...(loadedSettings.adminEmails ?? []), 'superadmin@superadmin.com'] };
                 try { await saveSettings(st2); applySettings(st2); setSettingsState(st2); } catch { /* ayar güncellenemedi */ }
             }
             setEmps(e); setReqs(r);
