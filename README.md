@@ -147,6 +147,11 @@ webapp/src/
 
 ### 🚀 Kurulum & Yapılandırma
 
+### Demo Giriş ###
+
+E-Posta : superadmin@superadmin.com
+Şifre : 123456
+
 #### Gereksinimler
 - AWS Quick hesabı (App Builder erişimi)
 - Node.js 18+
@@ -428,6 +433,11 @@ webapp/src/
 ---
 
 ### 🚀 Setup & Configuration
+
+### Demo Login ###
+
+E-mail: superadmin@superadmin.com
+Password: 123456
 
 #### Prerequisites
 - AWS Quick account (App Builder access)
